@@ -1,4 +1,4 @@
 build/
 dist/
 .DS_Store
-cross/lib/*.so*
+cross/lib/libSDL2.so
