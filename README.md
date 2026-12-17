@@ -15,3 +15,18 @@ make render    # build/render.host: play notes through the engine -> WAV, prints
 make bench     # CPU use of the test patches on this machine
 make aarch64   # build/render.aarch64 for the handheld (zig)
 ```
+
+## The 4all family
+
+| Project | What it is |
+|--|--|
+| [decks4all](https://github.com/kimschultzdev/decks4all) | DJ app |
+| [daw4all](https://github.com/kimschultzdev/daw4all) | DAW, with the three engines below built in |
+| [seq4all](https://github.com/kimschultzdev/seq4all) | MIDI sequencer engine and app (GEN in daw4all) |
+| [wave4all](https://github.com/kimschultzdev/wave4all) | wavetable synth engine and app (WAVE in daw4all) |
+| [sample4all](https://github.com/kimschultzdev/sample4all) | sampler engine (drum kits and instruments in daw4all) |
+
+daw4all builds in a copy of this engine. A new version reaches daw4all users with the next
+daw4all release (`make sync` in daw4all copies it).
+
+Contributions: [CONTRIBUTING.md](CONTRIBUTING.md) · third-party code: [THIRD_PARTY.md](THIRD_PARTY.md)
