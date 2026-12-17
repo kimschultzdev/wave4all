@@ -9,7 +9,7 @@
 #   make sd-bench  copy the bench to the SD card (only when Kim says so)
 #   make clean
 
-VERSION = 0.1-dev
+VERSION = 0.1
 CC     ?= cc
 CXX    ?= c++
 ZIG    ?= $(shell command -v zig 2>/dev/null || (python3 -c "import ziglang" 2>/dev/null && echo "python3 -m ziglang"))
